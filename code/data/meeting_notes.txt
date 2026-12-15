@@ -1,0 +1,5 @@
+Project Atlas weekly sync (fictional)
+- Neha will send the revised API contract to the vendor by Friday.
+- The login bug is still open. Sam to reproduce it.
+- Someone needs to book the security review.
+- Ravi: update the cost dashboard before 20 December.
