@@ -1,0 +1,5 @@
+# Day 2 - Claude AI Certified Developer course
+# Python 3.10 or later is required by the Anthropic SDK.
+anthropic>=2.21,<3      # tested with 2.21.0 on 16 Dec 2026
+pydantic>=2.7,<3        # JSON validation (Lesson 6)
+pytest>=8               # unit tests for tools and validators

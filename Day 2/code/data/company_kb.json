@@ -1,0 +1,27 @@
+{
+  "_note": "Fictional knowledge base for training. Replace with your own approved data.",
+  "policies": [
+    {"id": "POL-001", "title": "Expenses policy", "owner": "Finance", "last_reviewed": "2026-06-01",
+     "summary": "Claims within 60 days with receipts. Hotel cap GBP 160/night London, GBP 110 elsewhere. Mileage 45p/mile for the first 10,000 miles. Alcohol not reimbursable."},
+    {"id": "POL-002", "title": "Remote working policy", "owner": "HR", "last_reviewed": "2026-03-15",
+     "summary": "Up to 3 remote days a week with manager approval. Use the corporate VPN on public Wi-Fi."},
+    {"id": "POL-003", "title": "AI usage policy", "owner": "Governance", "last_reviewed": "2026-09-01",
+     "summary": "AI may be used for drafting, summarising and coding help. Human review before anything goes to customers. No secrets or special-category personal data. Register production AI use cases in the AI register."},
+    {"id": "POL-004", "title": "Procurement policy", "owner": "Finance", "last_reviewed": "2026-01-20",
+     "summary": "Three quotes above GBP 10,000. Finance Director approval above GBP 50,000. Security review for new software vendors."},
+    {"id": "POL-005", "title": "Incident management policy", "owner": "IT Operations", "last_reviewed": "2026-07-10",
+     "summary": "Sev 1: bridge call within 15 minutes, stakeholder updates every 30 minutes, post-incident review within 5 working days."},
+    {"id": "POL-006", "title": "Information security policy", "owner": "Security", "last_reviewed": "2026-05-05",
+     "summary": "MFA for all staff, passwords of 14+ characters, full-disk encryption, report phishing within 1 hour."}
+  ],
+  "systems": [
+    {"id": "SYS-WMS", "name": "Warehouse Management System", "vendor": "StackRoute", "owner": "Operations", "status": "degraded", "next_release": "2026-11-15"},
+    {"id": "SYS-HR", "name": "HR portal", "vendor": "PeopleDesk", "owner": "HR", "status": "operational", "next_release": null},
+    {"id": "SYS-ERP", "name": "Finance ERP", "vendor": "LedgerOne", "owner": "Finance", "status": "operational", "next_release": "2027-01-10"}
+  ],
+  "contacts": [
+    {"team": "IT Service Desk", "email": "servicedesk@aster.example", "hours": "24/7"},
+    {"team": "Governance", "email": "governance@aster.example", "hours": "Mon-Fri 09:00-17:30"},
+    {"team": "Finance", "email": "finance@aster.example", "hours": "Mon-Fri 09:00-17:00"}
+  ]
+}
