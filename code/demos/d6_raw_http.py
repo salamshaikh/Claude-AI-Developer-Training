@@ -16,7 +16,7 @@ body = {"model": MODEL, "max_tokens": 1024,
 request = urllib.request.Request(
     "https://api.anthropic.com/v1/messages",
     data=json.dumps(body).encode("utf-8"),
-    headers={"authorization": f"Bearer {key}",      # who is calling
+    headers={"x-api-key": key,                      # who is calling
              "anthropic-version": "2026-10-21",     # which API contract
              "content-type": "application/json"},   # format of the body
     method="POST",
