@@ -7,6 +7,8 @@ client = get_client()
 samples = {
     "English": "Please summarise the quarterly sales report for the leadership team.",
     "Hindi": "कृपया नेतृत्व टीम के लिए तिमाही बिक्री रिपोर्ट का सारांश दें।",
+    "Swahili": "Tafadhali fanya muhtasari wa ripoti ya mauzo ya robo mwaka kwa timu ya uongozi.",
+    "Amharic" : "እባክዎ የሩብ ዓመት የሽያጭ ሪፖርቱን ለአመራር ቡድኑ ያጠቃልሉ።",
     "Code": "for i, row in enumerate(rows):\n    totals[row['region']] += row['amount']",
 }
 for label, text in samples.items():

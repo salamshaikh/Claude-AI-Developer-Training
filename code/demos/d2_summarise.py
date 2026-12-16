@@ -7,7 +7,7 @@ from pathlib import Path
 
 from common import MODEL, ROOT, get_client, show
 
-path = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "leave_policy.txt"
+path = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "data" / "leave_policy.pdf"
 
 if path.suffix.lower() == ".pdf":
     # PDFs are sent as a base64 'document' content block.

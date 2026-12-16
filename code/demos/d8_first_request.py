@@ -5,7 +5,7 @@ from common import MODEL, get_client
 client = get_client()                      # reads the API key
 message = client.messages.create(          # POST /v1/messages
     model=MODEL,                           # which model
-    max_tokens=2048,                       # hard cap on generated tokens
+    # max_tokens=2048,                       # hard cap on generated tokens
     messages=[{"role": "user", "content": "What is an API? Two sentences."}],
 )
 print("id         :", message.id)          # unique message id

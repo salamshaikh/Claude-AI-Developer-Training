@@ -1,8 +1,14 @@
 """Run this first. It checks Python, the SDK and your key without spending tokens."""
 import sys
-
+import os
+from dotenv import load_dotenv
 import anthropic
+
 from common import MODEL, FAST_MODEL, get_client
+
+load_dotenv()
+
+print("Key found:", bool(os.getenv("ANTHROPIC_API_KEY")))
 
 print("Python :", sys.version.split()[0], "(3.10 or later is required)")
 print("SDK    :", anthropic.__version__)
