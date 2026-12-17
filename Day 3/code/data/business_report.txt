@@ -1,0 +1,31 @@
+ASTER FREIGHT LTD - Q3 OPERATIONS REVIEW (FICTIONAL TRAINING DATA)
+Prepared by: Operations Office    Date: 7 October 2026    Classification: Internal
+
+1. Summary
+Q3 revenue was GBP 18.4 million, up 6% on Q2 but 3% below the Q3 target of GBP 19.0 million.
+On-time delivery fell from 94.1% in Q2 to 91.3% in Q3. The decline is concentrated in the
+Northern hub after the warehouse management system (WMS) migration on 14 August.
+
+2. Customers
+Two enterprise customers, Halden Retail and Brightwell Pharma, raised formal complaints about late
+deliveries. Brightwell's contract (GBP 2.1 million a year) is up for renewal on 31 January 2027.
+Customer satisfaction (CSAT) dropped from 4.4 to 4.0 out of 5.
+
+3. Operations
+The WMS migration caused 9 days of degraded picking performance. The vendor, StackRoute, has
+committed to a fix release by 15 November. Overtime costs rose by GBP 310,000 in the quarter.
+Fleet utilisation remained stable at 82%. Fuel costs fell 4% due to route optimisation.
+
+4. People
+Driver attrition rose to 14% annualised (target: 10%). Exit interviews cite shift unpredictability.
+Two warehouse supervisor roles in the Northern hub remain vacant.
+
+5. Risks and decisions needed
+- Approve a temporary GBP 120,000 budget for agency staff in the Northern hub until the WMS fix.
+- Decide whether to offer Brightwell Pharma a service credit before renewal talks.
+- Review the driver shift-pattern policy; HR proposes fixed four-week rotas.
+- Compliance: the annual Driver Hours audit is due on 1 December 2026; evidence collection is 40% done.
+
+6. Outlook
+Q4 target is GBP 20.2 million. Management expects on-time delivery to recover to 94% by
+mid-December if the WMS fix lands on schedule.

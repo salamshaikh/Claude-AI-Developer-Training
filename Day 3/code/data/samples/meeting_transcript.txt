@@ -1,0 +1,17 @@
+Meeting: Weekly operations review - Manchester DC
+Date: 15 December 2026, 10:00-10:40
+Attendees: Daniel Okafor (Operations Director, chair), Priya Nair (Procurement), Tom Reilly (Analytics), Sarah Whitfield (Integration), Ben Carter (Warehouse Manager)
+
+Daniel: Morning all. Three items: WMS dispatch failures, the packaging invoice, and the BrightWave contract. Ben, start with dispatch.
+Ben: We had 41 dispatch failures last week, all on Thursday afternoon. The WMS returned 429 rate-limit errors and the retry button made it worse because people kept clicking it.
+Sarah: Our integration retries immediately with no back-off. The API guide says wait for Retry-After and stop after five retries. I can ship a fix by Friday 19 December.
+Daniel: Do it. Ben, can you brief the shift leads not to spam the retry button until then?
+Ben: Yes, today.
+Tom: For the record, the failures delayed 6 Linden Pharma orders. Two missed the 15:00 promise.
+Daniel: Priya, the Northgate invoice?
+Priya: INV-2026-0412 for 2,106 pounds including VAT. It matches PO-88213. I'll approve it for payment this week; it's due 28 December.
+Daniel: Fine. Last item, BrightWave.
+Priya: Contract MSA-2026-031 starts 1 January. Legal flagged the 90-day auto-renewal notice. We should diarise it.
+Daniel: Tom, set a reminder for the notice deadline and share it with Legal.
+Tom: Will do. I'll also set up the monthly SLA check against the 99.5 percent availability target.
+Daniel: Anything else? No. Thanks everyone.

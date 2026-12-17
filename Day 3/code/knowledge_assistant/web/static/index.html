@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enterprise AI Knowledge Assistant</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+<header class="top">
+  <div><h1>Enterprise AI Knowledge Assistant</h1><p class="sub" id="version">Aster Freight Ltd · v3.0</p></div>
+  <button id="new-chat" class="ghost" type="button">New conversation</button>
+</header>
+<div class="layout">
+  <aside class="panel">
+    <h2>Documents</h2>
+    <form id="upload-form">
+      <label class="drop" for="file">Choose a PDF, image or .txt file<br><small>max 20 MB · not stored after the session ends</small></label>
+      <input id="file" type="file" accept=".pdf,.png,.jpg,.jpeg,.gif,.webp,.txt" required>
+      <button type="submit">Upload</button>
+    </form>
+    <ul id="docs"></ul>
+    <div id="doc-output" class="output" hidden></div>
+  </aside>
+  <main class="panel chat">
+    <div class="modes" role="radiogroup" aria-label="Answer from">
+      <label><input type="radio" name="mode" value="policies" checked> Company policies</label>
+      <label><input type="radio" name="mode" value="documents"> My documents</label>
+      <label><input type="radio" name="mode" value="tools"> Tools</label>
+    </div>
+    <div id="error" class="error" role="alert" hidden></div>
+    <ol id="messages" aria-live="polite"></ol>
+    <form id="composer">
+      <label for="input" class="sr-only">Your question</label>
+      <textarea id="input" rows="2" maxlength="2000" placeholder="Ask a question… (Enter to send)" required></textarea>
+      <button id="send" type="submit">Send</button>
+    </form>
+  </main>
+</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

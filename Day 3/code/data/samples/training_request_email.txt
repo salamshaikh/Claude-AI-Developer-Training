@@ -1,0 +1,22 @@
+From: Sarah Whitfield <sarah.whitfield@aster.example>
+To: L&D Team <learning@aster.example>
+Date: 4 December 2026 09:12
+Subject: Training request - Claude API skills for the Integration team
+
+Hi L&D,
+
+Following the WMS outage review, I'd like to book Claude API training for my Integration team.
+
+- Who: 8 developers (Python, some FastAPI experience) plus 2 testers
+- What: document processing (invoices, delivery notes), building internal chatbots, and safe handling of customer data
+- Format: virtual, live, in two half-day sessions per week
+- When: ideally finished before the WMS v1 retirement on 31 March 2027; the team is not available 22 Dec - 5 Jan
+- Budget: up to GBP 9,000 from the Integration cost centre (CC-4410)
+- Must have: hands-on labs with our own (anonymised) documents; a short assessment at the end
+- Nice to have: a follow-up clinic one month later
+
+Can you get me two quotes by 18 December? Approver is Daniel Okafor.
+
+Thanks,
+Sarah Whitfield
+Integration Lead, IT
