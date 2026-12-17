@@ -14,7 +14,7 @@ from common.claude import banner
 from common.documents import load_file, pdf_block
 from common.tool_loop import run_tool_loop
 
-PURCHASE_ORDERS = {"PO-88213": {"supplier": "Northgate Packaging Supplies Ltd", "approved_total": 2106.00,
+PURCHASE_ORDERS = {"PO-88215": {"supplier": "Northgate Packaging Supplies Ltd", "approved_total": 2106.00,
                                 "status": "open", "budget_holder": "Priya Nair"}}
 RECORDED: list[dict] = []
 
@@ -24,6 +24,7 @@ TOOLS = [
                     "Returns supplier, approved total and status, or found=false.",
      "input_schema": {"type": "object", "properties": {"po_number": {"type": "string"}},
                       "required": ["po_number"], "additionalProperties": False}},
+    
     {"name": "record_invoice", "strict": True,
      "description": "Record an extracted invoice for accounts-payable approval. Call exactly once, AFTER "
                     "checking the PO. Set needs_review=true if anything does not match the PO.",

@@ -1,0 +1,6 @@
+zone,up_to_250kg,kg_251_500,kg_501_1000,next_day_surcharge
+Zone A - Greater Manchester,38.0,46.0,61.0,12.0
+Zone B - North of England,44.0,53.0,70.0,14.0
+Zone C - Midlands and Wales,49.0,59.0,78.0,15.0
+Zone D - South and London,56.0,67.0,89.0,18.0
+Zone E - Scotland,62.0,74.0,98.0,22.0

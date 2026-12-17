@@ -4,5 +4,6 @@
   {"id": "ENQ-1003", "channel": "email", "text": "Invoice AF-INV-55821 charges us the next-day surcharge on 4 pallets but we booked standard delivery. Please correct and reissue. - Accounts, Halden Retail"},
   {"id": "ENQ-1004", "channel": "chat", "text": "your driver damaged our loading bay door this morning at the Speke site, who do I report this to??"},
   {"id": "ENQ-1005", "channel": "email", "text": "Can I get a copy of your ISO 27001 certificate and your data processing agreement for our supplier audit? Thanks, Procurement team, Linden Pharma"},
-  {"id": "ENQ-1006", "channel": "web form", "text": "Do you deliver to Northern Ireland? What would 2 pallets of 300kg each cost?"}
+  {"id": "ENQ-1006", "channel": "web form", "text": "Do you deliver to Northern Ireland? What would 2 pallets of 300kg each cost?"},
+  {"id": "ENQ-1007", "channel": "email", "text": "Hello, we're interested in moving about 20 pallets a week from Manchester to Glasgow and would like a quote and your standard rates. Separately, our last invoice AF-INV-56002 shows a fuel surcharge we weren't told about, so please explain it and reissue if it's wrong. - Dan Pryce, Brightwell Supplies, dan.pryce@brightwell.example"}
 ]

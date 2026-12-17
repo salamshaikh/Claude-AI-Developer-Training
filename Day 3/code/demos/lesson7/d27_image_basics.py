@@ -11,7 +11,7 @@ from common import config
 from common.claude import banner, check_stop, safe_call, text_of, usage_line
 from common.documents import DocumentError, image_block, inspect_image, load_file, shrink_image, summarise_request
 
-path = Path(sys.argv[1] if len(sys.argv) > 1 else Path(config.SAMPLES_DIR, "wms_error_screenshot.png"))
+path = Path(sys.argv[1] if len(sys.argv) > 1 else Path(config.SAMPLES_DIR, "rate_card_table.png"))
 try:
     raw = load_file(path)
     info = inspect_image(raw)                              # real type from magic bytes, dimensions

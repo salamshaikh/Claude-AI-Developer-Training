@@ -40,6 +40,11 @@ for row in card.rows:
     writer.writerow(row.model_dump())
 print(buf.getvalue())
 
+out_path = Path(config.DATA_DIR, "output", "rate_card_table.csv")
+out_path.parent.mkdir(parents=True, exist_ok=True)
+out_path.write_text(buf.getvalue(), encoding="utf-8", newline="")
+print(f"CSV saved to: {out_path}")
+
 banner("Sanity checks")
 print("5 zones expected:", "OK" if len(card.rows) == 5 else f"got {len(card.rows)}")
 bad = [r.zone for r in card.rows if not (r.up_to_250kg < r.kg_251_500 < r.kg_501_1000)]
