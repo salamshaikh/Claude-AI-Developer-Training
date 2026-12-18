@@ -38,5 +38,5 @@ if reg.approvals.pending():
     except PermissionError as exc:
         print("  refused:", exc)
     banner("5. A team leader approves -> the APPLICATION executes the action")
-    done = reg.decide(pa.approval_id, "tom.leader", approve=True, approver_role="account_manager")
+    done = reg.decide(pa.approval_id, "tom.leader", approve=for , approver_role="account_manager")
     print(f"  {done.approval_id}: status={done.status} result={done.result}")

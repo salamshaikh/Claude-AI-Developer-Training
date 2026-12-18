@@ -31,6 +31,17 @@ for label, name, data in cases:
         print(f"ACCEPT  {label:<28} stored as {v.storage_id[:10]}... ({v.pages} page(s))")
     except UploadRejected as exc:
         print(f"REJECT  {label:<28} {exc}")
+banner("The two PDFs side by side")
+for name, data in [("company_profile.pdf", good), ("not_really_a.pdf", fake)]:
+    print(f"{name}: {len(data)} bytes, starts with {data[:8]!r}")
+    try:
+        v = validate_upload(name, data)
+        with pymupdf.open(stream=data, filetype="pdf") as doc:
+            text = doc[0].get_text().strip().replace("\n", " ")
+        print(f"  ACCEPT - {v.pages} page(s). Page 1 text: {text[:120]!r}")
+    except UploadRejected as exc:
+        print(f"  REJECT - {exc}")
+        print("  (a real PDF starts with b'%PDF-'; this one has no pages or text to show)")
 banner("File names are never trusted")
 for n in ["../../etc/passwd", "C:\\Windows\\system32\\evil.pdf", "report<script>.pdf", "  .pdf"]:
     print(f"{n!r:<36} -> {sanitise_filename(n)!r}")
