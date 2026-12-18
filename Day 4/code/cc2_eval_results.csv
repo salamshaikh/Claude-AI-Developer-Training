@@ -1,0 +1,17 @@
+version,case,category_ok,priority_ok,exact,output
+v1_zero_shot,E1,True,True,True,[MOCK] Response to a 111-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v1_zero_shot,E2,False,False,False,[MOCK] Response to a 99-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v1_zero_shot,E3,False,False,False,[MOCK] Response to a 106-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v1_zero_shot,E4,False,True,False,[MOCK] Response to a 136-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v1_zero_shot,E5,True,True,True,[MOCK] Response to a 128-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v1_zero_shot,E6,False,False,False,[MOCK] Response to a 108-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v1_zero_shot,E7,False,False,False,[MOCK] Response to a 126-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v1_zero_shot,E8,True,False,False,[MOCK] Response to a 120-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v2_spec,E1,True,True,True,[MOCK] Response to a 265-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v2_spec,E2,False,False,False,[MOCK] Response to a 253-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v2_spec,E3,False,False,False,[MOCK] Response to a 260-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v2_spec,E4,False,True,False,[MOCK] Response to a 290-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v2_spec,E5,True,True,True,[MOCK] Response to a 282-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v2_spec,E6,False,False,False,[MOCK] Response to a 262-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v2_spec,E7,False,False,False,[MOCK] Response to a 280-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>
+v2_spec,E8,True,False,False,[MOCK] Response to a 274-character prompt. category=security; priority=high; reason=mock. <summary>Mock summary.</summary>

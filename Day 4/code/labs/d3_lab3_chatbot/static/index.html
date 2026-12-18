@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AsterBot - Claude chatbot</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="chat">
+    <header>
+      <div>
+        <h1>AsterBot</h1>
+        <p class="sub">Internal assistant · powered by Claude</p>
+      </div>
+      <button id="new-chat" type="button">New conversation</button>
+    </header>
+    <div id="error" class="error" role="alert" hidden></div>
+    <ol id="messages" aria-live="polite"></ol>
+    <form id="composer">
+      <label for="input" class="sr-only">Your message</label>
+      <textarea id="input" rows="2" maxlength="4000" placeholder="Ask AsterBot… (Enter to send, Shift+Enter for a new line)" required></textarea>
+      <button id="send" type="submit">Send</button>
+    </form>
+    <p class="meta" id="meta"></p>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

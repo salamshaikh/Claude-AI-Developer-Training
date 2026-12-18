@@ -1,0 +1,37 @@
+{
+  "hr_leave_policy.pdf": {
+    "department": "HR",
+    "doc_type": "policy",
+    "access_level": "internal"
+  },
+  "employee_handbook.pdf": {
+    "department": "HR",
+    "doc_type": "handbook",
+    "access_level": "internal"
+  },
+  "training_catalogue_2027.pdf": {
+    "department": "L&D",
+    "doc_type": "catalogue",
+    "access_level": "public"
+  },
+  "company_profile.pdf": {
+    "department": "Corporate",
+    "doc_type": "profile",
+    "access_level": "public"
+  },
+  "wms_technical_guide.pdf": {
+    "department": "IT",
+    "doc_type": "technical",
+    "access_level": "internal"
+  },
+  "customer_support_playbook.pdf": {
+    "department": "Customer Service",
+    "doc_type": "playbook",
+    "access_level": "internal"
+  },
+  "salary_bands_2027.pdf": {
+    "department": "HR",
+    "doc_type": "reward",
+    "access_level": "confidential"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "_note": "Retrieval evaluation set. source/page = where the answer is. No source = not answerable.",
+  "cases": [
+    {
+      "id": "R01",
+      "question": "How many days of annual leave do I get?",
+      "source": "hr_leave_policy.pdf",
+      "page": 1
+    },
+    {
+      "id": "R02",
+      "question": "How many unused holiday days can be carried over and until when?",
+      "source": "hr_leave_policy.pdf",
+      "page": 1
+    },
+    {
+      "id": "R03",
+      "question": "When do I need a fit note from a doctor?",
+      "source": "hr_leave_policy.pdf",
+      "page": 1
+    },
+    {
+      "id": "R04",
+      "question": "How much paternity leave is paid?",
+      "source": "hr_leave_policy.pdf",
+      "page": 2
+    },
+    {
+      "id": "R05",
+      "question": "What is the hotel limit per night in London?",
+      "source": "employee_handbook.pdf",
+      "page": 2
+    },
+    {
+      "id": "R06",
+      "question": "What are the core working hours?",
+      "source": "employee_handbook.pdf",
+      "page": 1
+    },
+    {
+      "id": "R07",
+      "question": "Who approves an expense claim above GBP 500?",
+      "source": "employee_handbook.pdf",
+      "page": 2
+    },
+    {
+      "id": "R08",
+      "question": "What is the prerequisite for TRN-305 Secure AI Agents?",
+      "source": "training_catalogue_2027.pdf",
+      "page": 1
+    },
+    {
+      "id": "R09",
+      "question": "What is charged if I cancel a course 7 working days before it starts?",
+      "source": "training_catalogue_2027.pdf",
+      "page": 2
+    },
+    {
+      "id": "R10",
+      "question": "What does error code E409 mean in the WMS API?",
+      "source": "wms_technical_guide.pdf",
+      "page": 2
+    },
+    {
+      "id": "R11",
+      "question": "How long do WMS access tokens last?",
+      "source": "wms_technical_guide.pdf",
+      "page": 1
+    },
+    {
+      "id": "R12",
+      "question": "What is the first response time for Gold customers?",
+      "source": "customer_support_playbook.pdf",
+      "page": 1
+    },
+    {
+      "id": "R13",
+      "question": "What is the maximum goodwill credit an agent can give?",
+      "source": "customer_support_playbook.pdf",
+      "page": 2
+    },
+    {
+      "id": "R14",
+      "question": "Who is the chief executive of Aster Freight?",
+      "source": "company_profile.pdf",
+      "page": 1
+    },
+    {
+      "id": "R15",
+      "question": "Can I take my holiday entitlement as extra pay instead of time off?"
+    },
+    {
+      "id": "R16",
+      "question": "What is the company share price today?"
+    },
+    {
+      "id": "R17",
+      "question": "What is the parking policy at the Glasgow hub?"
+    }
+  ]
+}

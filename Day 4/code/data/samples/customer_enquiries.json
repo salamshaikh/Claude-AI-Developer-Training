@@ -1,0 +1,8 @@
+[
+  {"id": "ENQ-1001", "channel": "email", "text": "Hi, this is Mark from Corvo Foods. Our order ORD-77119 was promised for 17:00 today and tracking still says picking. Can you confirm it will arrive? Call me on 0161 000 0001."},
+  {"id": "ENQ-1002", "channel": "web form", "text": "We're a pharma distributor in Leeds looking for temperature-controlled pallet transport (2-8C), about 30 pallets a week from February. Please send pricing. Contact: Olivia Grant, olivia.grant@mereleeds.example"},
+  {"id": "ENQ-1003", "channel": "email", "text": "Invoice AF-INV-55821 charges us the next-day surcharge on 4 pallets but we booked standard delivery. Please correct and reissue. - Accounts, Halden Retail"},
+  {"id": "ENQ-1004", "channel": "chat", "text": "your driver damaged our loading bay door this morning at the Speke site, who do I report this to??"},
+  {"id": "ENQ-1005", "channel": "email", "text": "Can I get a copy of your ISO 27001 certificate and your data processing agreement for our supplier audit? Thanks, Procurement team, Linden Pharma"},
+  {"id": "ENQ-1006", "channel": "web form", "text": "Do you deliver to Northern Ireland? What would 2 pallets of 300kg each cost?"}
+]

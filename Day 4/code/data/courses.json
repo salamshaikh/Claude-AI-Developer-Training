@@ -1,0 +1,61 @@
+{
+  "_note": "Same data as training_catalogue_2027.pdf, as structured records for the course_search tool.",
+  "courses": [
+    {
+      "code": "TRN-101",
+      "title": "Claude Foundations for Business Users",
+      "duration": "1 day",
+      "delivery": "Virtual",
+      "price_gbp": 450,
+      "prerequisite": null
+    },
+    {
+      "code": "TRN-110",
+      "title": "Python for Analysts",
+      "duration": "3 days",
+      "delivery": "Virtual",
+      "price_gbp": 900,
+      "prerequisite": null
+    },
+    {
+      "code": "TRN-120",
+      "title": "Data Protection Essentials (UK GDPR)",
+      "duration": "Half day",
+      "delivery": "E-learning",
+      "price_gbp": 0,
+      "prerequisite": null
+    },
+    {
+      "code": "TRN-204",
+      "title": "Building RAG Applications with Claude",
+      "duration": "2 days",
+      "delivery": "Classroom, Manchester",
+      "price_gbp": 1150,
+      "prerequisite": "TRN-110"
+    },
+    {
+      "code": "TRN-305",
+      "title": "Secure AI Agents",
+      "duration": "2 days",
+      "delivery": "Classroom, London",
+      "price_gbp": 1350,
+      "prerequisite": "TRN-204"
+    },
+    {
+      "code": "TRN-410",
+      "title": "StackRoute WMS Administration",
+      "duration": "2 days",
+      "delivery": "Classroom, Leeds",
+      "price_gbp": 980,
+      "prerequisite": null
+    },
+    {
+      "code": "TRN-520",
+      "title": "Leading Change in Operations",
+      "duration": "1 day",
+      "delivery": "Classroom, Birmingham",
+      "price_gbp": 620,
+      "prerequisite": null
+    }
+  ]
+}

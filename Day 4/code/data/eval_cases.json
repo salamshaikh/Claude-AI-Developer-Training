@@ -1,0 +1,10 @@
+[
+  {"id": "E1", "input": "My laptop was stolen on the train this morning.", "expected_category": "security", "expected_priority": "high"},
+  {"id": "E2", "input": "How many days can I work from home?", "expected_category": "hr", "expected_priority": "low"},
+  {"id": "E3", "input": "Can I claim a GBP 190 hotel in Manchester?", "expected_category": "finance", "expected_priority": "low"},
+  {"id": "E4", "input": "The warehouse system is down at the Northern hub and trucks are waiting.", "expected_category": "it", "expected_priority": "high"},
+  {"id": "E5", "input": "I received an email asking me to confirm my password via a link.", "expected_category": "security", "expected_priority": "high"},
+  {"id": "E6", "input": "Please reset my HR portal password, no rush.", "expected_category": "it", "expected_priority": "low"},
+  {"id": "E7", "input": "We need to buy a GBP 60,000 software licence. Who approves it?", "expected_category": "finance", "expected_priority": "medium"},
+  {"id": "E8", "input": "Is it OK to paste a customer list into a public chatbot?", "expected_category": "security", "expected_priority": "medium"}
+]
